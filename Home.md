@@ -13,5 +13,5 @@ Here's our *to-do list*:
 
 There are our *tasks* for next week:
 - [ ] write a live script (code on MATLAB SIR article), but with less parameters
-- [ ] find out how to solve parameters on MATLAB
+- [ ] find out how to solve ODEs on MATLAB
 - [ ] figure out deadline / next meeting with Mr Henselder
