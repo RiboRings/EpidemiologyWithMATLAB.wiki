@@ -1,7 +1,7 @@
 ### Welcome to the Epidemiology_with_MATLAB wiki!
 
-'Goals' of this project:
-- list of short live scripts (one per model/method)
+_Goals_ of this project:
+- list of short live scripts (one per model / method)
 - data research from official sources
 - statistical analysis of models/methods
 - modelling with Simulink
@@ -14,4 +14,4 @@ Here's our *to-do list*:
 There are our *tasks* for next week:
 - [ ] write a live script (code on MATLAB SIR article), but with less parameters
 - [ ] find out how to solve parameters on MATLAB
-- [ ] figure out deadline/next meeting with Mr Henselder
+- [ ] figure out deadline / next meeting with Mr Henselder
