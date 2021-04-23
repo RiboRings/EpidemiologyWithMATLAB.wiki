@@ -8,10 +8,10 @@
 
 Here's our *to-do list*:
 - [X] Meet Mr Henselder
-- [ ] Meet Ms Nasarro
+- [X] Meet Ms Nasarro
 - [ ] Read literature
 
 These are our *tasks* for next week:
 - [ ] write a live script (code on MATLAB SIR article), but with less parameters
 - [ ] find out how to solve ODEs on MATLAB
-- [ ] figure out deadline / next meeting with Mr Henselder
+- [X] figure out deadline / next meeting with Mr Henselder
